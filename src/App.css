@@ -1,0 +1,179 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #550303;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: rgb(97, 53, 53);
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header {
+  background-color: #db5757;
+  color: rgb(13, 1, 1);
+  padding: 20px;
+  margin: -20px -20px 20px -20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+aside {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+aside img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+aside p {
+  margin: 0;
+  flex: 1;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+article {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: white;
+}
+
+article h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+article small {
+  color: #666;
+  font-style: italic;
+  display: block;
+  margin-bottom: 10px;
+}
+
+article p {
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* Tablet responsive styles */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .app {
+    padding: 15px;
+  }
+
+  header {
+    padding: 15px;
+    margin: -15px -15px 15px -15px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  aside {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  aside img {
+    width: 80px;
+    height: 80px;
+  }
+
+  article {
+    padding: 15px;
+  }
+
+  article h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Mobile responsive styles */
+@media (max-width: 480px) {
+  body {
+    padding: 5px;
+  }
+
+  .app {
+    padding: 10px;
+    box-shadow: none;
+  }
+
+  header {
+    padding: 12px;
+    margin: -10px -10px 15px -10px;
+    border-radius: 0;
+  }
+
+  header h1 {
+    font-size: 1.25rem;
+  }
+
+  aside {
+    padding: 12px;
+    gap: 15px;
+  }
+
+  aside img {
+    width: 60px;
+    height: 60px;
+  }
+
+  aside p {
+    font-size: 0.9rem;
+  }
+
+  main {
+    gap: 15px;
+  }
+
+  article {
+    padding: 12px;
+    border-radius: 3px;
+  }
+
+  article h3 {
+    font-size: 1.1rem;
+  }
+
+  article small {
+    font-size: 0.85rem;
+  }
+
+  article p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}
+
+
